@@ -1,0 +1,67 @@
+{
+  "density_estimation": {
+    "knn_k": 100,
+    "knn_density_range": [
+      0.00023116042533518252,
+      0.12365591397849514
+    ],
+    "nw_bandwidth": 1.5
+  },
+  "clustering": {
+    "silhouette_best_k": 3,
+    "silhouette_scores_by_k": {
+      "2": 0.2328386806111761,
+      "3": 0.2676972109579921,
+      "4": 0.21775640414388506,
+      "5": 0.24337297189274507,
+      "6": 0.20233871402600365,
+      "7": 0.1701803547637282,
+      "8": 0.15828520523157752
+    },
+    "chosen_k": 5,
+    "kmeans_silhouette": 0.24222209851091137,
+    "hier_silhouette_on_subsample": 0.2374904813364267,
+    "cophenetic_correlation": 0.728211829066422,
+    "adjusted_rand_index_vs_ground_truth": 0.9979874584066497,
+    "cluster_names": {
+      "0": "Late-Night Fragmented Scroller",
+      "1": "Casual Balanced User",
+      "2": "Digital Minimalist",
+      "3": "Binge Gamer",
+      "4": "Productivity Power User"
+    },
+    "pca_explained_variance": [
+      0.30289019198929457,
+      0.1575464706797064
+    ]
+  },
+  "decision_tree": {
+    "unpruned_test_accuracy": 0.9895,
+    "unpruned_test_f1_macro": 0.9901367262471688,
+    "unpruned_depth": 9,
+    "unpruned_n_leaves": 37.0,
+    "pruned_test_accuracy": 0.9895,
+    "pruned_test_f1_macro": 0.9901367262471688,
+    "pruned_depth": 9,
+    "pruned_n_leaves": 37.0,
+    "chosen_ccp_alpha": 0.0,
+    "binge_risk_tree_accuracy": 0.9125
+  },
+  "svm": {
+    "linear": {
+      "best_C": 0.1,
+      "accuracy": 0.999,
+      "f1_macro": 0.9988619148195781,
+      "n_support_vectors": 172,
+      "avg_margin_width": 3.595335874275701
+    },
+    "rbf": {
+      "best_C": 1,
+      "best_gamma": "scale",
+      "accuracy": 0.999,
+      "f1_macro": 0.9988619148195781,
+      "n_support_vectors": 569
+    },
+    "deployed_kernel": "linear"
+  }
+}

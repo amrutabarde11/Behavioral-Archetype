@@ -1,0 +1,60 @@
+PRUNED DECISION TREE RULES (alpha=0.000000)
+======================================================================
+|--- avg_session_duration_min <= 14.99
+|   |--- late_night_usage_min <= 53.95
+|   |   |--- num_notifications <= 38.65
+|   |   |   |--- total_screen_time_min <= 59.78
+|   |   |   |   |--- num_apps_installed <= 45.35
+|   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |--- num_apps_installed >  45.35
+|   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |--- total_screen_time_min >  59.78
+|   |   |   |   |--- productivity_ratio <= 0.35
+|   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |--- productivity_ratio >  0.35
+|   |   |   |   |   |--- truncated branch of depth 2
+|   |   |--- num_notifications >  38.65
+|   |   |   |--- productivity_ratio <= 0.36
+|   |   |   |   |--- num_sessions_per_day <= 23.45
+|   |   |   |   |   |--- truncated branch of depth 5
+|   |   |   |   |--- num_sessions_per_day >  23.45
+|   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |--- productivity_ratio >  0.36
+|   |   |   |   |--- weekend_weekday_ratio <= 0.92
+|   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |--- weekend_weekday_ratio >  0.92
+|   |   |   |   |   |--- class: Casual Balanced User
+|   |--- late_night_usage_min >  53.95
+|   |   |--- avg_session_gap_min <= 10.75
+|   |   |   |--- peak_hour_sin <= -0.96
+|   |   |   |   |--- class: Casual Balanced User
+|   |   |   |--- peak_hour_sin >  -0.96
+|   |   |   |   |--- class: Late-Night Fragmented Scroller
+|   |   |--- avg_session_gap_min >  10.75
+|   |   |   |--- peak_hour_cos <= 0.87
+|   |   |   |   |--- class: Casual Balanced User
+|   |   |   |--- peak_hour_cos >  0.87
+|   |   |   |   |--- gender_Non-binary <= 0.50
+|   |   |   |   |   |--- class: Late-Night Fragmented Scroller
+|   |   |   |   |--- gender_Non-binary >  0.50
+|   |   |   |   |   |--- class: Casual Balanced User
+|--- avg_session_duration_min >  14.99
+|   |--- productivity_ratio <= 0.26
+|   |   |--- gaming_ratio <= 0.32
+|   |   |   |--- late_night_usage_min <= 55.55
+|   |   |   |   |--- class: Casual Balanced User
+|   |   |   |--- late_night_usage_min >  55.55
+|   |   |   |   |--- class: Binge Gamer
+|   |   |--- gaming_ratio >  0.32
+|   |   |   |--- avg_session_duration_min <= 18.16
+|   |   |   |   |--- gaming_ratio <= 0.59
+|   |   |   |   |   |--- truncated branch of depth 3
+|   |   |   |   |--- gaming_ratio >  0.59
+|   |   |   |   |   |--- class: Binge Gamer
+|   |   |   |--- avg_session_duration_min >  18.16
+|   |   |   |   |--- class: Binge Gamer
+|   |--- productivity_ratio >  0.26
+|   |   |--- peak_hour_cos <= 0.68
+|   |   |   |--- class: Productivity Power User
+|   |   |--- peak_hour_cos >  0.68
+|   |   |   |--- class: Casual Balanced User

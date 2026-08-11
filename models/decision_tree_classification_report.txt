@@ -1,0 +1,11 @@
+                                precision    recall  f1-score   support
+
+                   Binge Gamer       1.00      0.99      1.00       314
+          Casual Balanced User       0.97      0.99      0.98       567
+            Digital Minimalist       0.99      0.99      0.99       273
+Late-Night Fragmented Scroller       1.00      0.99      0.99       485
+       Productivity Power User       0.99      0.98      0.99       361
+
+                      accuracy                           0.99      2000
+                     macro avg       0.99      0.99      0.99      2000
+                  weighted avg       0.99      0.99      0.99      2000
